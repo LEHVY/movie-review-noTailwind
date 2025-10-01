@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "open sans";
+    font-size: 16px;
+    line-height: 1.5;
+    background: #181818;
+    color: white;
+
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    max-width: 90%;
+    justify-content: space-between;
+    margin: 10px auto 0;
+}
+
+.header .leftheader {
+    background: #e6b91e;
+    padding: 4px 7px;
+    border-radius: 10%;
+    color: black;
+    font-weight: 800;
+    margin-left: 3rem;
+
+
+}
+
+.header .rightheader {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: space-between;
+    margin-top: 4px;
+    font-size: .9rem;
+    cursor: pointer;
+}
+
+.header .rightheader .firstrightheaderlist {
+    color: red;
+
+}
+
+.header .rightheader li {
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+.header .rightheader .search {
+    color: white;
+    font-size: .79rem;
+    margin-top: 1.5px;
+
+}
+
+.header .rightheader .lastrightheaderlist {
+    margin-right: 100px;
+
+}
+
+.homeABORT {
+    display: none;
+
+}
+
+.homeDISPLAY {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    max-width: 90%;
+    margin: 5rem auto;
+
+}
+
+
+.first {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #f8e39c;
+}
+
+.second {
+    color: #e6b91f;
+    font-size: 4rem;
+    font-weight: 700;
+    word-spacing: 20px;
+
+}
+
+.third {
+    margin-top: 1.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f8e39c;
+}
+
+.fourth button {
+    background: #e6b91f;
+    border: none;
+    border-radius: .8rem;
+    padding: .7rem 3rem;
+    margin-top: 3rem;
+    box-shadow: 4px 4px 12px black;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: ease .6s;
+
+
+}
+
+.fourth button:hover {
+    transform: translateY(-2px);
+
+
+}
+
+
+
+
+
+.searchsection {
+    position: relative;
+    width: 40%;
+    margin: auto;
+    margin-top: 10rem;
+
+}
+
+.searchsection input {
+    width: 100%;
+    background: #060a0b;
+    border: none;
+    border-radius: 20px;
+    padding: 0.8rem 2.5rem;
+    font-size: 1rem;
+    outline: none;
+    color: white;
+    box-shadow: 4px 6px 12px rgba(0, 0, 0, 0.8);
+}
+
+.icon-left {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+.icon-right {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(to bottom right, #4285F4 40%, #34A853, #FBBC05, #EA4335);
+    cursor: pointer;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: rgba(255, 0, 0, 0);
+
+}
+
+/* .searchsection input::placeholder{
+    text-align: start;
+
+
+} */
+
+
+.info {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 3rem auto;
+    max-width: 90%;
+    color: #f5d879;
+    text-align: center;
+    text-indent: -1rem;
+}
+
+
+.searchABORT {
+    display: none;
+}
+
+
+
+.movie-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 10px cyan,
+        0 0 10px cyan,
+        0 0 10px cyan,
+        0 0 10px cyan,
+        0 0 10px cyan;
+
+} 
+#results {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.movie-card {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    width: 400px;
+    height: 500px;
+}
+.movie-card h3{
+    display: flex;
+    justify-content: center;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.hover-description {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-y: auto;
+}
+
+.movie-card:hover .hover-description {
+
+    visibility: visible;
+    opacity: 1;
+}
